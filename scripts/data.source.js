@@ -37,11 +37,11 @@ window.WALIFE = {
     },
     {
       slug: 'club-italia-flyers',
-      cats: ['events', 'vr'],
+      cats: ['events', 'editorial', 'vr'],
       title: 'Club Italia flyers',
       date: '2026-10-01',
       img: 'img/projects/club-italia-flyers.webp',
-      tags: { it: 'Eventi / VR Integrated Works', en: 'Events / VR Integrated Works' },
+      tags: { it: 'Eventi / Editoriale / VR Integrated Works', en: 'Events / Editorial / VR Integrated Works' },
       desc: {
         it: 'Una serie di poster per gli eventi musicali della community Club Italia in VRChat, affiancati da progetti di comunicazione e identità del gruppo.',
         en: 'A series of posters for the Club Italia community’s music events in VRChat, alongside pieces focused on the group’s communication and identity.'
