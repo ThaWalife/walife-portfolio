@@ -36,7 +36,7 @@ if (arch) {
       it.hidden = !show;
       if (show) n++;
     });
-    count.textContent = tpl.replace('{n}', String(n));
+    count.textContent = n === 1 && count.dataset.tpl1 ? count.dataset.tpl1 : tpl.replace('{n}', String(n));
     empty.style.display = n ? 'none' : 'block';
   };
   arch.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((b) =>

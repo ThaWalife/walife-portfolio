@@ -11,12 +11,14 @@ window.WALIFE = {
   /* project categories (filters on the projects page) */
   CATEGORIES: {
     identity: { it: 'Identità', en: 'Identity' },
+    editorial: { it: 'Editoriale', en: 'Editorial' },
+    artwork: { it: 'Artwork', en: 'Artwork' },
     events: { it: 'Eventi', en: 'Events' },
     merch: { it: 'Merch', en: 'Merch' },
-    vr: { it: 'VR Integrated Works', en: 'VR Integrated Works' },
     experiments: { it: 'Esperimenti', en: 'Experiments' },
     school: { it: 'Progetti scolastici', en: 'School Projects' },
-    motion: { it: 'Video edit', en: 'Video Edits' }
+    motion: { it: 'Video edit', en: 'Video Edits' },
+    vr: { it: 'VR Integrated Works', en: 'VR Integrated Works' }
   },
 
   /* newest first. `img` = cover, `url` (optional) overrides the link */
@@ -59,11 +61,11 @@ window.WALIFE = {
     },
     {
       slug: 'octopus-brand-collab',
-      cats: ['events', 'vr', 'motion'],
+      cats: ['artwork', 'events', 'motion', 'vr'],
       title: 'Octopus Brand Collab',
       date: '2026-04-30',
       img: 'img/projects/octopus-brand-collab.webp',
-      tags: { it: 'Eventi / VR Integrated Works / Video edit', en: 'Events / VR Integrated Works / Video edits' },
+      tags: { it: 'Artwork / Eventi / Video edit / VR Integrated Works', en: 'Artwork / Events / Video edits / VR Integrated Works' },
       desc: {
         it: 'Una collaborazione tra Walife e Octopus Brand, dal 2024 al 2026: artwork, contenuti social, video promozionali e moda digitale nella realtà virtuale.',
         en: 'A collaboration between Walife and Octopus Brand, from 2024 to 2026: artworks, social content, promo videos and digital fashion in virtual reality.'
@@ -119,11 +121,11 @@ window.WALIFE = {
     },
     {
       slug: 'elaborato-conclusivo-del-percorso-scolastico',
-      cats: ['school', 'vr'],
+      cats: ['editorial', 'school', 'vr'],
       title: { it: 'Elaborato conclusivo', en: 'Final School Project' },
       date: '2025-06-12',
       img: 'img/projects/elaborato-conclusivo.webp',
-      tags: { it: 'Progetti scolastici / VR Integrated Works', en: 'School Projects / VR Integrated Works' },
+      tags: { it: 'Editoriale / Progetti scolastici / VR Integrated Works', en: 'Editorial / School Projects / VR Integrated Works' },
       desc: {
         it: 'L’elaborato conclusivo del percorso scolastico: un progetto grafico completo di 62 pagine.',
         en: 'The final project of my school path: a complete 62-page graphic work.'

@@ -39,7 +39,7 @@ const tpl = t(lang, 'pjCount');
           <button class="chip" type="button" data-view-btn="list" aria-pressed="false">{t(lang, 'pjList')}</button>
         </div>
       </div>
-      <p class="count" data-count data-tpl={tpl} aria-live="polite">{tpl.replace('{n}', String(total))}</p>
+      <p class="count" data-count data-tpl={tpl} data-tpl1={t(lang, 'pjCount1')} aria-live="polite">{tpl.replace('{n}', String(total))}</p>
 
       <div class="cards">
         {projects.map((p, i) => <ProjectCard p={p} lang={lang} level={2} loading={i < 3 ? 'eager' : 'lazy'} pinned={PINNED.includes(p.slug)} />)}
