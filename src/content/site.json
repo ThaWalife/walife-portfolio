@@ -248,7 +248,7 @@
     }
   },
   "ABOUT": {
-    "photo": "img/walife.webp",
+    "photo": "brand/walife-symbol-green.svg",
     "photoFallback": "img/logo.webp",
     "tools": [
       {

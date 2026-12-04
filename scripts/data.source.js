@@ -161,7 +161,7 @@ window.WALIFE = {
      Education / experience: most recent first.
      ---------------------------------------------------------- */
   ABOUT: {
-    photo: 'img/walife.webp',
+    photo: 'brand/walife-symbol-green.svg',
     photoFallback: 'img/logo.webp',
     tools: [
       { abbr: 'Ai', name: 'Adobe Illustrator', level: 'adv', fg: '#FF9A00', bg: '#330000' },
