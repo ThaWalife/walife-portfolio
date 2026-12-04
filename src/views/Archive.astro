@@ -6,7 +6,18 @@ import { t, type Lang } from '../lib/i18n';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const projects = site.PROJECTS as any[];
+// Progetti fissati in cima all'archivio, in questo ordine (per i recruiter). Gli altri seguono nell'ordine di site.json.
+const PINNED = [
+  'elaborato-conclusivo-del-percorso-scolastico',
+  'club-italia-flyers',
+  'octopus-brand-collab',
+  'the-tower-official-merch-design',
+];
+const all = site.PROJECTS as any[];
+const projects = [
+  ...PINNED.map((s) => all.find((p) => p.slug === s)).filter(Boolean),
+  ...all.filter((p) => !PINNED.includes(p.slug)),
+];
 const cats = site.CATEGORIES as Record<string, Record<Lang, string>>;
 const total = projects.length;
 const tpl = t(lang, 'pjCount');
@@ -31,7 +42,7 @@ const tpl = t(lang, 'pjCount');
       <p class="count" data-count data-tpl={tpl} aria-live="polite">{tpl.replace('{n}', String(total))}</p>
 
       <div class="cards">
-        {projects.map((p, i) => <ProjectCard p={p} lang={lang} level={2} loading={i < 3 ? 'eager' : 'lazy'} />)}
+        {projects.map((p, i) => <ProjectCard p={p} lang={lang} level={2} loading={i < 3 ? 'eager' : 'lazy'} pinned={PINNED.includes(p.slug)} />)}
       </div>
       <p class="empty" data-empty>{t(lang, 'pjEmpty')}</p>
     </div>

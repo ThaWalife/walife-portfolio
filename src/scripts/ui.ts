@@ -1,6 +1,5 @@
 // UI condivisa: tema, preferenza lingua, orologio, reveal, filtri archivio + anteprima flottante.
 import './fx';
-import './sound';
 
 // campo di foglie dietro al vetro (canvas 2D, statico con reduced-motion)
 const leafCanvas = document.querySelector<HTMLCanvasElement>('[data-leaves]');
@@ -16,14 +15,6 @@ const store = {
 document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]').forEach((a) =>
   a.addEventListener('click', () => store.set('wl-lang', a.dataset.langSwitch!)),
 );
-
-const clocks = document.querySelectorAll('[data-clock]');
-if (clocks.length) {
-  const fmt = new Intl.DateTimeFormat('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
-  const tick = () => clocks.forEach((c) => { c.textContent = fmt.format(new Date()); });
-  tick();
-  setInterval(tick, 20000);
-}
 
 const rv = document.querySelectorAll('.rv');
 if ('IntersectionObserver' in window) {

@@ -73,7 +73,7 @@ const email = site.SOCIALS.find((s) => s.name === 'Email')!;
       <span class="label">{t(lang, 'abCtIdx')}</span>
       <h2>{t(lang, 'abCtTitle')}</h2>
       <a class="mail" href={email.url}>{email.handle}</a>
-      <div><a class="btn" data-snd href={url(routes.archive[lang])}>{t(lang, 'abWork')}</a></div>
+      <div><a class="btn" href={url(routes.archive[lang])}>{t(lang, 'abWork')}</a></div>
     </div>
   </section>
   <script>

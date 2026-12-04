@@ -53,66 +53,6 @@ test('chi sono (home): il testo si rivela scrollando, grigio con contrasto leggi
   expect(await page.locator('[data-scrub] .on').count()).toBeGreaterThan(on1);
 });
 
-test.describe('suono opt-in', () => {
-  test('OFF: nessun pluck (hover e tastiera), nessun AudioContext', async ({ page }) => {
-    await page.goto('archivio/');
-    await page.locator('.pill a[data-snd]').first().hover();
-    await page.locator('.card').first().hover();
-    await page.keyboard.press('Tab'); await page.keyboard.press('Tab');
-    const w = await page.evaluate(() => (window as any).__wlSound);
-    expect(w.plays).toBe(0);
-    expect(w.ctx).toBe(0);
-    await expect(page.locator('[data-sound-toggle]')).toHaveAttribute('aria-pressed', 'false');
-  });
-
-  test('ON dopo gesto: hover e focus da tastiera suonano, un solo AudioContext, preferenza persistente', async ({ page }) => {
-    await page.goto('archivio/');
-    await page.locator('[data-sound-toggle]').click();
-    await expect(page.locator('[data-sound-toggle]')).toHaveAttribute('aria-pressed', 'true');
-    const base = await page.evaluate(() => (window as any).__wlSound.plays);
-    await page.waitForTimeout(150);
-    await page.locator('.card').first().hover();
-    await expect.poll(() => page.evaluate(() => (window as any).__wlSound.plays)).toBeGreaterThan(base);
-    const mid = await page.evaluate(() => (window as any).__wlSound.plays);
-    await page.waitForTimeout(150);
-    await page.locator('.pill a[data-snd]').first().focus();
-    await page.keyboard.press('Shift+Tab');
-    await page.keyboard.press('Tab');
-    await expect.poll(() => page.evaluate(() => (window as any).__wlSound.plays)).toBeGreaterThan(mid);
-    expect(await page.evaluate(() => (window as any).__wlSound.ctx)).toBe(1);
-    await page.reload();
-    await expect(page.locator('[data-sound-toggle]')).toHaveAttribute('aria-pressed', 'true');
-    expect(await page.evaluate(() => (window as any).__wlSound.ctx)).toBe(0); // nessun contesto prima di un gesto
-  });
-
-  test('reduced-motion: toggle disabilitato, 0 pluck e nessun contesto anche con ON salvato', async ({ browser }) => {
-    const ctx = await browser.newContext({ reducedMotion: 'reduce' });
-    const page = await ctx.newPage();
-    await page.addInitScript(() => localStorage.setItem('wl-sound', '1'));
-    await page.goto('archivio/');
-    await expect(page.locator('[data-sound-toggle]')).toBeDisabled();
-    await page.locator('.card').first().hover();
-    await page.keyboard.press('Tab');
-    const w = await page.evaluate(() => (window as any).__wlSound);
-    expect(w.plays).toBe(0);
-    expect(w.ctx).toBe(0);
-    await ctx.close();
-  });
-
-  test('touch: nessun suono su hover', async ({ browser }) => {
-    const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, hasTouch: true, isMobile: true });
-    const page = await ctx.newPage();
-    await page.goto('archivio/');
-    await page.locator('[data-sound-toggle]').click();
-    await page.waitForTimeout(150);
-    const before = await page.evaluate(() => (window as any).__wlSound.plays);
-    await page.locator('.card').first().dispatchEvent('pointerenter');
-    await page.waitForTimeout(150);
-    expect(await page.evaluate(() => (window as any).__wlSound.plays)).toBe(before);
-    await ctx.close();
-  });
-});
-
 test('card progetto: link alle pagine dettaglio interne (IT e EN)', async ({ page }) => {
   await page.goto('archivio/');
   const hrefs = await page.locator('.card').evaluateAll((els) => els.map((e) => (e as HTMLAnchorElement).href));

@@ -55,23 +55,22 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
   <body data-page={page}>
     <a class="skip" href="#main">{t(lang, 'skip')}</a>
     <header class="pillbar">
-      <a class={home ? 'brand brand-home' : 'brand'} href={url(routes.home[lang])} aria-label="Walife, Home" data-snd>
+      <a class={home ? 'brand brand-home' : 'brand'} href={url(routes.home[lang])} aria-label="Walife, Home">
         {home && <img class="lw" src={url('brand/walife-lockup-horizontal-white.svg')} alt="Walife" width="66" height="26" />}
         <img class="lg" src={url('brand/walife-lockup-horizontal-green.svg')} alt={home ? '' : 'Walife'} width="66" height="26" />
       </a>
       <nav class="pill center" aria-label="Main">
         {center.map((k) => (
-          <a href={url(routes[k][lang])} aria-current={k === page ? 'page' : undefined} data-snd>{label(k)}</a>
+          <a href={url(routes[k][lang])} aria-current={k === page ? 'page' : undefined}>{label(k)}</a>
         ))}
       </nav>
       <div class="right">
         <div class="pill">
-          <a class="cta" href={url(routes.contact[lang])} aria-current={page === 'contact' ? 'page' : undefined} data-snd>{label('contact')}</a>
+          <a class="cta" href={url(routes.contact[lang])} aria-current={page === 'contact' ? 'page' : undefined}>{label('contact')}</a>
           <div class="lang" role="group" aria-label={t(lang, 'lang')}>
             <a href={url(P.it)} hreflang="it" lang="it" data-lang-switch="it" aria-current={lang === 'it' ? 'true' : undefined}>IT</a>
             <a href={url(P.en)} hreflang="en" lang="en" data-lang-switch="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
           </div>
-          <button type="button" data-sound-toggle aria-pressed="false" title={t(lang, 'sound')}>{t(lang, 'sound')}</button>
         </div>
       </div>
     </header>
@@ -90,7 +89,7 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
       <div class="wrap foot-grid">
         <div class="fcol">
           <img src={url('brand/walife-lockup-horizontal-white.svg')} alt="Walife" width="150" height="59" loading="lazy" />
-          <p class="small">© 2026 Walife · Federico</p>
+          <p class="small">© 2026 Walife</p>
         </div>
         <nav class="fcol" aria-label={t(lang, 'fPages')}>
           <p class="fh">{t(lang, 'fPages')}</p>
@@ -105,7 +104,6 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
           <a href={url(routes.privacy[lang])}>{t(lang, 'privacy')}</a>
           <a href={url(routes.cookies[lang])}>{t(lang, 'cookies')}</a>
           <a href="#main" data-top>{t(lang, 'toTop')}</a>
-          <p class="small">{t(lang, 'ctTime')} <span data-clock>--:--</span> CET</p>
         </div>
       </div>
       <Field class="engr" name="meadow-footer" layers={3} w={1600} h={560} />
