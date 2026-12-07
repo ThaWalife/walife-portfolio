@@ -97,7 +97,7 @@ test('archivio: 12 progetti, filtri per categoria coerenti con data.js, vista li
     const n = site.PROJECTS.filter((p: any) => p.cats.includes(cat)).length;
     await page.locator(`[data-filter=${cat}]`).click();
     await expect(page.locator('.card:not([hidden])')).toHaveCount(n);
-    await expect(page.locator('[data-count]')).toHaveText(`${n} progetti`);
+    await expect(page.locator('[data-count]')).toHaveText(n === 1 ? '1 progetto' : `${n} progetti`);
   }
   await page.locator('[data-filter=all]').click();
   await page.locator('[data-view-btn=list]').click();

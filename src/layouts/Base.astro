@@ -55,9 +55,9 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
   <body data-page={page}>
     <a class="skip" href="#main">{t(lang, 'skip')}</a>
     <header class="pillbar">
-      <a class={home ? 'brand brand-home' : 'brand'} href={url(routes.home[lang])} aria-label="Walife, Home">
-        {home && <img class="lw" src={url('brand/walife-lockup-horizontal-white.svg')} alt="Walife" width="66" height="26" />}
-        <img class="lg" src={url('brand/walife-lockup-horizontal-green.svg')} alt={home ? '' : 'Walife'} width="66" height="26" />
+      <a class="brand brand-home" href={url(routes.home[lang])} aria-label="Walife, Home" data-tone={home ? 'light' : 'dark'}>
+        <img class="lw" src={url('brand/walife-lockup-horizontal-white.svg')} alt="" width="66" height="26" />
+        <img class="lg" src={url('brand/walife-lockup-horizontal-green.svg')} alt="" width="66" height="26" />
       </a>
       <nav class="pill center" aria-label={t(lang, 'navMain')}>
         {center.map((k) => (

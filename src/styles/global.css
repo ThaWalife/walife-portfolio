@@ -468,7 +468,10 @@ body[data-page='about'] section.inner:nth-last-of-type(2) { padding-bottom: calc
 .lvl.l3 i, .lvl.l2 i:nth-child(-n + 2) { background: var(--green); }
 .lv-legend { display: flex; align-items: center; gap: 10px; justify-content: flex-end; margin-top: 18px; font: 600 12px/1 var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; }
 .lv-legend .lvl { margin-left: 8px; }
-.tools-grid li .lvl { flex: none; }
+.tools-grid .tx { min-width: 0; }
+.tools-grid .lv { display: flex; align-items: center; gap: 10px; }
+.tools-grid li .lvl { flex: none; margin-left: 0; }
+.tools-grid li .lvl i { width: 16px; }
 
 .pj-book-track .pj-spacer { background: transparent; }
 @media (max-width: 600px) { .pj-book-track .pj-spacer { display: none; } }

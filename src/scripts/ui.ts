@@ -16,6 +16,25 @@ document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]').forEach((a) =
   a.addEventListener('click', () => store.set('wl-lang', a.dataset.langSwitch!)),
 );
 
+// logo dell'header (tutte le pagine): bianco sopra le sezioni verdi, verde sopra quelle chiare.
+// Si guarda il riquadro delle sezioni, non l'elemento sotto il punto: onde e decorazioni che sbordano non ingannano più il controllo.
+const brand = document.querySelector<HTMLElement>('.brand-home');
+if (brand) {
+  const greens = [...document.querySelectorAll<HTMLElement>('.on-green')];
+  let tick = false;
+  const upd = () => {
+    tick = false;
+    const r = brand.getBoundingClientRect();
+    const y = r.top + r.height / 2, x = r.left + r.width / 2;
+    const onGreen = greens.some((g) => { const b = g.getBoundingClientRect(); return y >= b.top && y <= b.bottom && x >= b.left && x <= b.right; });
+    brand.dataset.tone = onGreen ? 'light' : 'dark';
+  };
+  const req = () => { if (!tick) { tick = true; requestAnimationFrame(upd); } };
+  addEventListener('scroll', req, { passive: true });
+  addEventListener('resize', req);
+  upd();
+}
+
 const sweepReveal = revealOnView([...document.querySelectorAll('.rv')]);
 
 // Archivio: filtro per categoria + vista griglia/lista + anteprima che segue il cursore (vista lista)

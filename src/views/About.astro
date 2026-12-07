@@ -39,7 +39,7 @@ const email = site.SOCIALS.find((s) => s.name === 'Email')!;
       <p class="lv-legend" aria-hidden="true"><span class="lvl l3"><i></i><i></i><i></i></span> {t(lang, 'abLvAdv')} <span class="lvl l2"><i></i><i></i><i></i></span> {t(lang, 'abLvInt')}</p>
       <ul class="tools-grid">
         {A.tools.map((tool: any) => (
-          <li class="rv"><span class="ab" aria-hidden="true">{tool.abbr}</span><span><span class="nm">{tool.name}</span><span class="lv" style="display:block">{lv(tool.level)}</span></span><span class={`lvl ${tool.level === 'adv' ? 'l3' : 'l2'}`} aria-hidden="true"><i></i><i></i><i></i></span></li>
+          <li class="rv"><span class="ab" aria-hidden="true">{tool.abbr}</span><span class="tx"><span class="nm">{tool.name}</span><span class="lv">{lv(tool.level)}<span class={`lvl ${tool.level === 'adv' ? 'l3' : 'l2'}`} aria-hidden="true"><i></i><i></i><i></i></span></span></span></li>
         ))}
       </ul>
     </div>

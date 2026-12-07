@@ -26,7 +26,7 @@ export function mountLeaves(canvas: HTMLCanvasElement, reduced: boolean) {
     const z = 0.3 + Math.random() * 0.7; // profondità: 0.3 lontano … 1 vicino
     return {
       p: paths[i % paths.length], x: Math.random() * w, y: Math.random() * h, z,
-      s: (140 + Math.random() * 260) * z, vy: -(6 + Math.random() * 16) * z,
+      s: (130 + Math.random() * 190) * z, vy: -(6 + Math.random() * 16) * z,
       ph: Math.random() * 6.28, spin: 0.25 + Math.random() * 0.6, rot: Math.random() * 6.28, rv: (Math.random() - 0.5) * 0.25,
       w: i % 3 === 0,
     };
@@ -59,10 +59,10 @@ export function mountLeaves(canvas: HTMLCanvasElement, reduced: boolean) {
       ctx.scale(sx, k);
       ctx.translate(-VW / 2, -VH / 2);
       const rgb = l.w ? WHITE : GREEN;
-      ctx.fillStyle = `rgba(${rgb},${(0.32 + 0.5 * l.z) * (flip > 0 ? 1 : 0.72)})`;
+      ctx.fillStyle = `rgba(${rgb},${(0.24 + 0.36 * l.z) * (flip > 0 ? 1 : 0.72)})`;
       ctx.fill(l.p);
       ctx.lineWidth = 1.2 / k;
-      ctx.strokeStyle = `rgba(255,255,255,${0.6 * l.z})`;
+      ctx.strokeStyle = `rgba(255,255,255,${0.45 * l.z})`;
       ctx.stroke(l.p);
       ctx.restore();
     }
