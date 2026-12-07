@@ -82,7 +82,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Club Italia, community di VRChat · lavoro su commissione",
+        "en": "Club Italia, a VRChat community · commissioned work"
+      },
+      "role": {
+        "it": "Progettazione dei poster per gli eventi musicali e dei materiali di comunicazione del gruppo",
+        "en": "Design of the posters for the music events and of the group’s communication materials"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Serie di poster per eventi musicali e grafiche di comunicazione e identità del gruppo",
+        "en": "A series of music-event posters plus communication and identity graphics for the group"
+      }
+    }
   },
   "the-tower-official-merch-design": {
     "links": [
@@ -379,7 +396,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "The Tower, club internazionale nato in VR · lavoro su commissione",
+        "en": "The Tower, an international club born in VR · commissioned work"
+      },
+      "role": {
+        "it": "Design della linea di merchandising ufficiale, poster per eventi e materiali promozionali",
+        "en": "Design of the official merch line, event posters and promotional materials"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "T-shirt Standard Edition e Limited Edition, poster collab The Tower x PSHQ, concept Arkano Inc., poster evento, materiali per i media",
+        "en": "Standard Edition and Limited Edition T-shirts, The Tower x PSHQ collab poster, Arkano Inc. concept, event poster, media materials"
+      }
+    }
   },
   "visual-experiments-2": {
     "links": [],
@@ -426,7 +460,24 @@
         "h": 720,
         "loop": true
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Progetto personale",
+        "en": "Personal project"
+      },
+      "role": {
+        "it": "Sperimentazione di tecniche, composizioni e stili senza un brief",
+        "en": "Experimenting with techniques, compositions and styles without a brief"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Studi grafici e un video sperimentale",
+        "en": "Graphic studies and an experimental video"
+      }
+    }
   },
   "gdt-identity": {
     "links": [],
@@ -476,7 +527,24 @@
           ]
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Clan GDT (Guerrieri delle Tenebre), community di Destiny 2",
+        "en": "GDT clan (Guerrieri delle Tenebre), a Destiny 2 community"
+      },
+      "role": {
+        "it": "Progettazione del logo e della micro brand identity",
+        "en": "Design of the logo and the micro brand identity"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Logo ispirato alle tre classi del gioco e tavole di applicazione",
+        "en": "A logo inspired by the game’s three classes, with application boards"
+      }
+    }
   },
   "visual-experiments-1": {
     "links": [],
@@ -521,7 +589,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Progetto personale",
+        "en": "Personal project"
+      },
+      "role": {
+        "it": "Sperimentazione di tecniche, composizioni e stili senza un brief",
+        "en": "Experimenting with techniques, compositions and styles without a brief"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Raccolta di studi grafici",
+        "en": "A collection of graphic studies"
+      }
+    }
   },
   "urban-hideout": {
     "links": [],
@@ -592,15 +677,90 @@
         "it": "Software usati: Photoshop, Illustrator, Blender, Unity",
         "en": "Software: Photoshop, Illustrator, Blender, Unity"
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Progetto personale",
+        "en": "Personal project"
+      },
+      "role": {
+        "it": "Concept, modellazione e ambientazione 3D dell’appartamento",
+        "en": "Concept, 3D modelling and set dressing of the apartment"
+      },
+      "tools": [
+        "Photoshop",
+        "Illustrator",
+        "Blender",
+        "Unity"
+      ],
+      "output": {
+        "it": "Ambiente 3D esplorabile e render delle singole stanze",
+        "en": "An explorable 3D environment and renders of each room"
+      }
+    }
   },
   "elaborato-conclusivo-del-percorso-scolastico": {
     "links": [],
     "blocks": [
       {
         "type": "p",
-        "it": "L’elaborato conclusivo del mio percorso scolastico: un progetto grafico completo di 62 pagine. Sfoglialo qui sotto, pagina per pagina.",
-        "en": "The final project of my school path: a complete 62-page graphic work. Browse it below, page by page."
+        "it": "La tesina con cui ho chiuso il quarto anno del corso di Operatore Ipermediale, nell’anno scolastico 2024/2025: un volume di 62 pagine sulla realtà virtuale, sulla sua evoluzione tecnologica e sui suoi effetti sulla società di oggi. Ho curato sia i contenuti sia l’intero progetto grafico, dalla copertina all’ultima pagina.",
+        "en": "The thesis that closed the fourth year of my Multimedia Operator course, in the 2024/2025 school year: a 62-page volume about virtual reality, its technological evolution and its effects on today’s society. I handled both the content and the entire graphic design, from the cover to the last page."
+      },
+      {
+        "type": "label",
+        "it": "01 — Il tema",
+        "en": "01 — The subject"
+      },
+      {
+        "type": "h",
+        "it": "Dalla tecnologia all’esperienza personale",
+        "en": "From the technology to my own experience"
+      },
+      {
+        "type": "p",
+        "it": "Il volume è diviso in otto capitoli. Parte dalle basi, cioè cos’è la realtà virtuale, quali tipi esistono e com’è nata, poi passa ai principi di funzionamento (immersione, interattività, presenza), ai componenti hardware e alle applicazioni concrete in intrattenimento, formazione, medicina e architettura. Seguono gli impatti sociali e culturali e il software. L’ultimo capitolo racconta la mia esperienza: la progettazione di avatar e di mondi virtuali e i lavori realizzati in VR, anche per aziende.",
+        "en": "The volume is split into eight chapters. It starts from the basics, what virtual reality is, which kinds exist and how it began, then moves on to how it works (immersion, interactivity, presence), the hardware and its real-world uses in entertainment, education, medicine and architecture. Social and cultural impact and software follow. The last chapter tells my own experience: designing avatars and virtual worlds, and the VR work I have done, including for companies."
+      },
+      {
+        "type": "label",
+        "it": "02 — L’obiettivo",
+        "en": "02 — The goal"
+      },
+      {
+        "type": "p",
+        "it": "Spiegare in modo chiaro gli elementi tecnici e i dispositivi che rendono possibile l’esperienza immersiva, e mostrare con progetti reali come uso la realtà virtuale nel mio lavoro di grafico.",
+        "en": "To explain clearly the technical elements and devices that make immersive experiences possible, and to show through real projects how I use virtual reality in my work as a graphic designer."
+      },
+      {
+        "type": "label",
+        "it": "03 — Le scelte progettuali",
+        "en": "03 — Design choices"
+      },
+      {
+        "type": "h",
+        "it": "Un gradiente come filo conduttore",
+        "en": "A gradient as the common thread"
+      },
+      {
+        "type": "p",
+        "it": "Tutto il volume è tenuto insieme da un gradiente rosa-azzurro che richiama le luci dei visori. Ogni capitolo si apre con una pagina intera sfumata, con il titolo grande e l’intervallo di pagine. Le testatine usano un’etichetta sfumata con piccoli pixel quadrati, un richiamo al digitale, e i numeri di pagina sono grandi e nello stesso gradiente. Il testo corre su una, due o tre colonne a seconda della densità dei contenuti, alternato a immagini a tutta larghezza. Il capitolo sulla mia esperienza passa su fondo scuro, per staccare la parte personale da quella informativa.",
+        "en": "The whole volume is held together by a pink-to-blue gradient that recalls the light of VR headsets. Each chapter opens with a full-bleed gradient page showing the title and its page range. Running heads use a gradient tab with small square pixels, a nod to the digital world, and page numbers are large and in the same gradient. Body text runs on one, two or three columns depending on how dense the content is, alternating with full-width images. The chapter about my own experience switches to a dark background, to set the personal part apart from the informative one."
+      },
+      {
+        "type": "p",
+        "it": "Per la tipografia ho abbinato un carattere display bold e arrotondato per titoli e aperture a un sans-serif lineare per i testi. [DA COMPLETARE: nomi dei font e struttura della griglia, per esempio numero di colonne e margini]",
+        "en": "For typography I paired a bold, rounded display face for titles and openers with a clean sans-serif for body text. [DA COMPLETARE: font names and grid structure, e.g. number of columns and margins]"
+      },
+      {
+        "type": "label",
+        "it": "04 — Il volume",
+        "en": "04 — The volume"
+      },
+      {
+        "type": "p",
+        "it": "Sfoglialo qui sotto, pagina per pagina. Clicca su una pagina per vederla a schermo intero.",
+        "en": "Flip through it below, page by page. Click a page to see it full screen."
       },
       {
         "type": "book",
@@ -917,7 +1077,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Tesina del 4° anno, corso Operatore Ipermediale · CFP ASFOL, a.s. 2024/2025",
+        "en": "Fourth-year thesis, Multimedia Operator course · CFP ASFOL, 2024/2025"
+      },
+      "role": {
+        "it": "Ricerca, testi, progetto grafico e impaginazione dell’intero volume",
+        "en": "Research, copywriting, graphic design and layout of the whole volume"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Volume editoriale di 62 pagine in 8 capitoli: copertina, indice, aperture di capitolo e impaginato completo",
+        "en": "A 62-page editorial volume in 8 chapters: cover, contents, chapter openers and full layout"
+      }
+    }
   },
   "dragone7-identity": {
     "links": [],
@@ -976,7 +1153,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Dragone7, streamer · lavoro su commissione",
+        "en": "Dragone7, streamer · commissioned work"
+      },
+      "role": {
+        "it": "Identità visiva per il canale e asset per lo streaming",
+        "en": "Visual identity for the channel and streaming assets"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Asset animati per lo streaming, pagina offline, pannelli, ranks degli iscritti",
+        "en": "Animated streaming assets, offline screen, panels, subscriber ranks"
+      }
+    }
   },
   "cloud-paradise": {
     "links": [],
@@ -1048,7 +1242,24 @@
           ]
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Progetto personale [DA COMPLETARE: confermare se personale o su commissione]",
+        "en": "Personal project [DA COMPLETARE: confirm personal or commissioned]"
+      },
+      "role": {
+        "it": "Progettazione del mondo virtuale e delle risorse grafiche collegate",
+        "en": "Design of the virtual world and its related graphic assets"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Mondo virtuale e serie di risorse grafiche",
+        "en": "A virtual world and a series of graphic assets"
+      }
+    }
   },
   "edits": {
     "links": [
@@ -1135,7 +1346,24 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Progetto personale",
+        "en": "Personal project"
+      },
+      "role": {
+        "it": "Montaggio, effetti e studi sul movimento",
+        "en": "Editing, effects and motion studies"
+      },
+      "tools": [
+        "After Effects"
+      ],
+      "output": {
+        "it": "Serie di video edit pubblicati su YouTube",
+        "en": "A series of video edits published on YouTube"
+      }
+    }
   },
   "octopus-brand-collab": {
     "links": [],
@@ -1249,7 +1477,26 @@
           }
         ]
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Octopus Brand (Youth S.r.l., Milano) · collaborazione freelance e stage",
+        "en": "Octopus Brand (Youth S.r.l., Milan) · freelance collaboration and internship"
+      },
+      "role": {
+        "it": "Art direction digitale, grafica social, video edit, moda digitale",
+        "en": "Digital art direction, social graphics, video editing, digital fashion"
+      },
+      "tools": [
+        "Adobe Creative Cloud",
+        "Blender",
+        "Unity"
+      ],
+      "output": {
+        "it": "Artwork per i social 2025, artwork per Diario Be You 2026, due videoclip per i Summer Sales 2025, capi digitali per la realtà virtuale",
+        "en": "Social artworks 2025, artworks for Diario Be You 2026, two video clips for Summer Sales 2025, digital garments for virtual reality"
+      }
+    }
   },
   "celestia-identity": {
     "links": [
@@ -1643,6 +1890,23 @@
         "it": "Mappa: Kaira S.",
         "en": "Map: Kaira S."
       }
-    ]
+    ],
+    "brief": {
+      "context": {
+        "it": "Celestia, community italiana di VRChat",
+        "en": "Celestia, an Italian VRChat community"
+      },
+      "role": {
+        "it": "Percorso di comunicazione completo: campagna teaser, identità visiva, risorse grafiche per la mappa, poster",
+        "en": "The full communication path: teaser campaign, visual identity, graphic assets for the map, posters"
+      },
+      "tools": [
+        "[DA COMPLETARE: software usati]"
+      ],
+      "output": {
+        "it": "Teaser video da 15 s, logotype e simbolo, palette e tipografia, versioni 3D chrome, variante di Halloween, poster e volantini",
+        "en": "15-second teaser video, logotype and symbol, palette and typography, 3D chrome versions, Halloween variant, posters and flyers"
+      }
+    }
   }
 }

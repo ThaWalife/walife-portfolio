@@ -21,6 +21,40 @@ if (!reduced) {
   );
 }
 
+// ── reveal affidabile: mostra un elemento appena entra (o sta per entrare) nello schermo, oppure se è già stato superato.
+// Una passata di sicurezza a scroll fermo, al resize, al load e dopo 2,5 s: nessun elemento resta mai bloccato a opacity 0,
+// nemmeno scorrendo velocissimo (quando l'IntersectionObserver può saltare il fotogramma in cui l'elemento era visibile).
+export function revealOnView(els: Element[], onShow?: (el: Element) => void) {
+  const pending = new Set(els);
+  const show = (el: Element) => {
+    if (!pending.delete(el)) return;
+    el.classList.add('in');
+    io?.unobserve(el);
+    onShow?.(el);
+  };
+  const io = 'IntersectionObserver' in window
+    ? new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting || (e.boundingClientRect.height > 0 && e.boundingClientRect.bottom < 0)) show(e.target);
+      }), { threshold: 0, rootMargin: '0px 0px 15% 0px' })
+    : null;
+  if (!io) { els.forEach(show); return () => {}; }
+  els.forEach((el) => io.observe(el));
+  const sweep = () => {
+    if (!pending.size) return;
+    const limit = innerHeight * 1.15;
+    pending.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if ((r.width || r.height) && r.top < limit) show(el); // visibile o già superato (gli elementi nascosti hanno rettangolo vuoto)
+    });
+  };
+  let t = 0;
+  addEventListener('scroll', () => { clearTimeout(t); t = window.setTimeout(sweep, 120); }, { passive: true });
+  addEventListener('resize', sweep);
+  addEventListener('load', sweep);
+  setTimeout(sweep, 2500);
+  return sweep;
+}
+
 // ── reveal per riga/parola dei titoli
 function splitWords(root: Node, counter = { i: 0 }) {
   [...root.childNodes].forEach((node) => {
@@ -42,8 +76,11 @@ const splits = [...document.querySelectorAll<HTMLElement>('[data-split]')];
 if (!reduced) {
   html.classList.add('js-split');
   splits.forEach((el) => splitWords(el)); // le parole restano nel DOM come testo normale: lettori di schermo OK
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.2 });
-  splits.forEach((el) => io.observe(el));
+  // a fine animazione il titolo passa a "done": niente più maschere né trasformazioni, quindi mai tagliato o fermo a metà
+  revealOnView(splits, (el) => {
+    const n = el.querySelectorAll('.w').length;
+    setTimeout(() => el.classList.add('done'), 1100 + n * 55 + 150);
+  });
 }
 
 // ── transizione di pagina: foglio di vetro con il prato che sale (uscita) e riscende (ingresso). ~0,35 s + ~0,45 s.

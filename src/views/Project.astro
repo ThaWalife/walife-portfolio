@@ -19,6 +19,15 @@ const paths = { it: projectPath(slug, 'it'), en: projectPath(slug, 'en') };
 // testo scuro o chiaro sul campione, a seconda della luminanza
 const ink = (hex: string) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)); return 0.299 * r + 0.587 * g + 0.114 * b > 150 ? '#071218' : '#F2F4F7'; };
 const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
+// Scheda sintetica (opzionale): contesto, ruolo, strumenti, output. I segnaposto [DA COMPLETARE: …] vengono evidenziati.
+const brief = content.brief as undefined | { context?: any; role?: any; tools?: string[]; output?: any };
+const briefRows = brief ? ([
+  ['pgContext', brief.context && loc(brief.context, lang)],
+  ['pgRole', brief.role && loc(brief.role, lang)],
+  ['pgTools', brief.tools?.length ? brief.tools.join(' · ') : ''],
+  ['pgOutput', brief.output && loc(brief.output, lang)],
+] as [string, string][]).filter(([, v]) => v) : [];
+const todo = (s: string) => s.split(/(\[DA COMPLETARE[^\]]*\])/);
 ---
 <Base lang={lang} page="archive" paths={paths} title={`${title} | Walife`} description={p.desc[lang]}>
   <section class="inner pj">
@@ -41,6 +50,18 @@ const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
         </dl>
       </aside>
     </div>
+
+    {briefRows.length > 0 && (
+      <div class="wrap">
+        <section class="pj-brief" aria-label={t(lang, 'pgBrief')}>
+          <dl>
+            {briefRows.map(([k, v]) => (
+              <div><dt class="label">{t(lang, k)}</dt><dd>{todo(v).map((part) => part.startsWith('[DA COMPLETARE') ? <mark class="todo">{part}</mark> : part)}</dd></div>
+            ))}
+          </dl>
+        </section>
+      </div>
+    )}
 
     <div class="wrap pj-main">
       <div class="pj-body">
@@ -71,7 +92,7 @@ const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
                 <button class="btn pj-pl-arrow r" type="button" data-pl-next aria-label={t(lang, 'pgNextImg')}>→</button>
               </div>
               <div class="pj-pl-bar">
-                <ul class="pj-pl-thumbs" aria-label="Thumbnails">
+                <ul class="pj-pl-thumbs" aria-label={t(lang, 'thumbs')}>
                   {b.items.map((i: any, k: number) => <li><button type="button" data-pl-go={k} aria-label={`${k + 1}`} aria-current={k === 0 ? 'true' : undefined}><img src={url(i.src)} alt="" width="120" height="120" loading="lazy" decoding="async" /></button></li>)}
                 </ul>
                 <span class="label" data-pl-count>1 / {b.items.length}</span>
@@ -119,7 +140,7 @@ const ig = (id: string) => `https://www.instagram.com/p/${id}/`;
       </div>
     </div>
 
-    <nav class="wrap pj-nav" aria-label="Progetti">
+    <nav class="wrap pj-nav" aria-label={t(lang, 'navProjects')}>
       <a class="pj-pn" href={url(projectPath(prev.slug, lang))}><span class="label">← {t(lang, 'pgPrev')}</span><strong>{loc(prev.title, lang)}</strong></a>
       <a class="pj-pn r" href={url(projectPath(next.slug, lang))}><span class="label">{t(lang, 'pgNext')} →</span><strong>{loc(next.title, lang)}</strong></a>
     </nav>

@@ -59,7 +59,7 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
         {home && <img class="lw" src={url('brand/walife-lockup-horizontal-white.svg')} alt="Walife" width="66" height="26" />}
         <img class="lg" src={url('brand/walife-lockup-horizontal-green.svg')} alt={home ? '' : 'Walife'} width="66" height="26" />
       </a>
-      <nav class="pill center" aria-label="Main">
+      <nav class="pill center" aria-label={t(lang, 'navMain')}>
         {center.map((k) => (
           <a href={url(routes[k][lang])} aria-current={k === page ? 'page' : undefined}>{label(k)}</a>
         ))}
@@ -74,7 +74,7 @@ const mobile: PageKey[] = ['home', 'archive', 'about', 'contact'];
         </div>
       </div>
     </header>
-    <nav class="pill mobile-nav" aria-label="Main (mobile)">
+    <nav class="pill mobile-nav" aria-label={t(lang, 'navMain')}>
       {mobile.map((k) => (
         <a href={url(routes[k][lang])} aria-current={k === page ? 'page' : undefined}>{label(k)}</a>
       ))}

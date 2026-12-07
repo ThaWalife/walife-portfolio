@@ -1,5 +1,5 @@
 // UI condivisa: tema, preferenza lingua, orologio, reveal, filtri archivio + anteprima flottante.
-import './fx';
+import { revealOnView } from './fx';
 
 // campo di foglie dietro al vetro (canvas 2D, statico con reduced-motion)
 const leafCanvas = document.querySelector<HTMLCanvasElement>('[data-leaves]');
@@ -16,11 +16,7 @@ document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch]').forEach((a) =
   a.addEventListener('click', () => store.set('wl-lang', a.dataset.langSwitch!)),
 );
 
-const rv = document.querySelectorAll('.rv');
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
-  rv.forEach((el) => io.observe(el));
-} else rv.forEach((el) => el.classList.add('in'));
+const sweepReveal = revealOnView([...document.querySelectorAll('.rv')]);
 
 // Archivio: filtro per categoria + vista griglia/lista + anteprima che segue il cursore (vista lista)
 const arch = document.querySelector<HTMLElement>('[data-archive]');
@@ -38,6 +34,7 @@ if (arch) {
     });
     count.textContent = n === 1 && count.dataset.tpl1 ? count.dataset.tpl1 : tpl.replace('{n}', String(n));
     empty.style.display = n ? 'none' : 'block';
+    requestAnimationFrame(sweepReveal); // le card appena riapparse o spostate in alto non restano invisibili
   };
   arch.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((b) =>
     b.addEventListener('click', () => {
@@ -49,6 +46,7 @@ if (arch) {
     b.addEventListener('click', () => {
       arch.dataset.view = b.dataset.viewBtn!;
       arch.querySelectorAll('[data-view-btn]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      requestAnimationFrame(sweepReveal); // in vista Lista le righe sono più basse: molte entrano subito nello schermo
     }),
   );
 

@@ -212,8 +212,9 @@ window.WALIFE = {
   },
 
   SOCIALS: [
-    { name: 'Discord', handle: 'thawalife', url: 'https://discord.com/users/139710182526550016' },
     { name: 'Email', handle: 'thawalife@gmail.com', url: 'mailto:thawalife@gmail.com' },
+    { name: 'LinkedIn', handle: 'in/walife', url: 'https://www.linkedin.com/in/walife/' },
+    { name: 'Discord', handle: 'thawalife', url: 'https://discord.com/users/139710182526550016' },
     { name: 'TikTok', handle: '@thawalife', url: 'https://www.tiktok.com/@thawalife' },
     { name: 'Bluesky', handle: '@thawalife.com', url: 'https://bsky.app/profile/thawalife.com' }
   ],
@@ -230,8 +231,8 @@ window.WALIFE = {
       abF1: '21 anni', abF2: 'Italia', abF3: 'Tecnico grafico',
       abToolsIdx: 'SOFTWARE', abToolsTitle: 'I miei <em>strumenti.</em>',
       abLvAdv: 'Avanzato', abLvInt: 'Intermedio', abLvBase: 'Base',
-      abEduIdx: 'FORMAZIONE', abEduTitle: 'Education',
-      abExpIdx: 'ESPERIENZE', abExpTitle: 'Experience',
+      abEduIdx: 'FORMAZIONE', abEduTitle: 'Cosa ho studiato',
+      abExpIdx: 'ESPERIENZE', abExpTitle: 'Dove ho lavorato',
       abCtIdx: 'CONTATTI', abCtTitle: 'Scrivimi, rispondo volentieri.',
       abWork: 'Guarda i lavori ↗',
       pgBack: '← Tutti i progetti',
@@ -269,7 +270,7 @@ window.WALIFE = {
       heroNote: 'Trascina il badge. Clicca per girarlo.',
       scroll: 'SCORRI',
       badgeTop: 'WALIFE / PORTFOLIO', badgeKicker: 'PORTFOLIO 2026', badgeRole: 'GRAPHIC DESIGNER',
-      badgeBackKicker: 'INFO & CONTATTI', badgeBackTitle: 'CHANNELS',
+      badgeBackKicker: 'INFO & CONTATTI', badgeBackTitle: 'CANALI',
       badgeWith: 'PROGETTI CONDIVISI CON',
       badgeFlipHint: 'CLICCA PER TORNARE',
       badgeBottom: 'PS · AI · BLENDER · UNITY',
@@ -293,7 +294,6 @@ window.WALIFE = {
       ctLead: 'Hai un progetto in mente?',
       ctLink: 'Parliamone insieme.',
       ctFooter: 'WALIFE PORTFOLIO',
-      ctTime: 'ORA LOCALE',
       toTop: 'TORNA SU ↑'
     },
     en: {
@@ -307,8 +307,8 @@ window.WALIFE = {
       abF1: '21 years old', abF2: 'Italy', abF3: 'Graphic technician',
       abToolsIdx: 'SOFTWARE', abToolsTitle: 'My <em>tools.</em>',
       abLvAdv: 'Advanced', abLvInt: 'Intermediate', abLvBase: 'Basic',
-      abEduIdx: 'EDUCATION', abEduTitle: 'Education',
-      abExpIdx: 'EXPERIENCE', abExpTitle: 'Experience',
+      abEduIdx: 'EDUCATION', abEduTitle: 'What I studied',
+      abExpIdx: 'EXPERIENCE', abExpTitle: 'Where I’ve worked',
       abCtIdx: 'CONTACT', abCtTitle: 'Write to me, I’m happy to reply.',
       abWork: 'See the work ↗',
       pgBack: '← All projects',
@@ -365,12 +365,11 @@ window.WALIFE = {
       s1t: 'Brand Identity', s1p: 'Logos, visual languages, brand communication and guidelines.',
       s2t: 'Digital Design', s2p: 'Social assets, campaigns and web visuals.',
       s3t: 'Editorial & Print', s3p: 'Posters, layouts, publications and print-ready materials.',
-      s4t: '3D Modeling & Environment Art', s4p: '3D models, props, and rendered environments',
+      s4t: '3D Modeling & Environment Art', s4p: '3D models, props and rendered environments.',
       ctIdx: '05 / CONTACT',
       ctLead: 'Have a project in mind?',
       ctLink: 'Let’s talk it through.',
       ctFooter: 'WALIFE PORTFOLIO',
-      ctTime: 'LOCAL TIME',
       toTop: 'BACK TO TOP ↑'
     }
   }

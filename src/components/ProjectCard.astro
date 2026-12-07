@@ -12,7 +12,7 @@ const year = String(p.date).slice(0, 4);
   <div class="img"><img src={url(p.img)} alt={`${title}, ${p.tags[lang]}`} width="800" height="600" loading={loading} decoding="async" /></div>
   <div class="body">
     <span class="tags">{p.tags[lang]} · {year}</span>
-    <H>{pinned && <span class="pin"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>{t(lang, 'pinned')}</span>}{title}</H>
+    <H>{pinned && <span class="pin"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>{t(lang, 'pinned')}</span>}<span class="t">{title}</span></H>
     <p>{p.desc[lang]}</p>
     <span class="go">{t(lang, 'openProject')}</span>
   </div>
