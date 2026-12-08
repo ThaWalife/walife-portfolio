@@ -93,11 +93,13 @@
         "en": "Design of the posters for the music events and of the group’s communication materials"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Photoshop",
+        "Illustrator",
+        "Blender"
       ],
       "output": {
-        "it": "Serie di poster per eventi musicali e grafiche di comunicazione e identità del gruppo",
-        "en": "A series of music-event posters plus communication and identity graphics for the group"
+        "it": "Serie di poster per eventi musicali, alcuni con oggetti modellati in 3D, e grafiche di comunicazione e identità del gruppo",
+        "en": "A series of music-event posters, some featuring 3D-modelled objects, plus communication and identity graphics for the group"
       }
     }
   },
@@ -407,7 +409,9 @@
         "en": "Design of the official merch line, event posters and promotional materials"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Photoshop",
+        "Illustrator",
+        "Blender"
       ],
       "output": {
         "it": "T-shirt Standard Edition e Limited Edition, poster collab The Tower x PSHQ, concept Arkano Inc., poster evento, materiali per i media",
@@ -471,7 +475,9 @@
         "en": "Experimenting with techniques, compositions and styles without a brief"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Photoshop",
+        "Blender",
+        "After Effects"
       ],
       "output": {
         "it": "Studi grafici e un video sperimentale",
@@ -538,7 +544,7 @@
         "en": "Design of the logo and the micro brand identity"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Illustrator"
       ],
       "output": {
         "it": "Logo ispirato alle tre classi del gioco e tavole di applicazione",
@@ -600,7 +606,9 @@
         "en": "Experimenting with techniques, compositions and styles without a brief"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Illustrator",
+        "Photoshop",
+        "Blender"
       ],
       "output": {
         "it": "Raccolta di studi grafici",
@@ -680,18 +688,17 @@
     ],
     "brief": {
       "context": {
-        "it": "Progetto personale",
-        "en": "Personal project"
+        "it": "Progetto personale: un ambiente 3D progettato da me",
+        "en": "Personal project: a 3D environment I designed"
       },
       "role": {
         "it": "Concept, modellazione e ambientazione 3D dell’appartamento",
         "en": "Concept, 3D modelling and set dressing of the apartment"
       },
       "tools": [
-        "Photoshop",
-        "Illustrator",
         "Blender",
-        "Unity"
+        "Unity",
+        "Photoshop"
       ],
       "output": {
         "it": "Ambiente 3D esplorabile e render delle singole stanze",
@@ -704,8 +711,8 @@
     "blocks": [
       {
         "type": "p",
-        "it": "La tesina con cui ho chiuso il quarto anno del corso di Operatore Ipermediale, nell’anno scolastico 2024/2025: un volume di 62 pagine sulla realtà virtuale, sulla sua evoluzione tecnologica e sui suoi effetti sulla società di oggi. Ho curato sia i contenuti sia l’intero progetto grafico, dalla copertina all’ultima pagina.",
-        "en": "The thesis that closed the fourth year of my Multimedia Operator course, in the 2024/2025 school year: a 62-page volume about virtual reality, its technological evolution and its effects on today’s society. I handled both the content and the entire graphic design, from the cover to the last page."
+        "it": "Per l’esame che chiudeva il quarto anno del corso di Operatore Ipermediale (a.s. 2024/2025) dovevo presentare un elaborato su un argomento concordato con il professore. La realtà virtuale è una mia grande passione, quindi ho scelto lei: ne è nato un volume di 62 pagine sulla sua evoluzione tecnologica e sui suoi effetti sulla società di oggi. Ho curato sia i contenuti sia l’intero progetto grafico, dalla copertina all’ultima pagina.",
+        "en": "For the exam that closed the fourth year of my Multimedia Operator course (2024/2025) I had to present a thesis on a subject agreed with my teacher. Virtual reality is a big passion of mine, so that is what I chose: the result is a 62-page volume about its technological evolution and its effects on today’s society. I handled both the content and the entire graphic design, from the cover to the last page."
       },
       {
         "type": "label",
@@ -749,8 +756,8 @@
       },
       {
         "type": "p",
-        "it": "Per la tipografia ho abbinato un carattere display bold e arrotondato per titoli e aperture a un sans-serif lineare per i testi. [DA COMPLETARE: nomi dei font e struttura della griglia, per esempio numero di colonne e margini]",
-        "en": "For typography I paired a bold, rounded display face for titles and openers with a clean sans-serif for body text. [DA COMPLETARE: font names and grid structure, e.g. number of columns and margins]"
+        "it": "Per la tipografia ho abbinato un carattere display bold e arrotondato per titoli e aperture a un sans-serif lineare per i testi, così le pagine restano leggibili anche quando sono dense di informazioni.",
+        "en": "For typography I paired a bold, rounded display face for titles and openers with a clean sans-serif for body text, so the pages stay readable even when they are dense with information."
       },
       {
         "type": "label",
@@ -1088,7 +1095,9 @@
         "en": "Research, copywriting, graphic design and layout of the whole volume"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "InDesign",
+        "Illustrator",
+        "Photoshop"
       ],
       "output": {
         "it": "Volume editoriale di 62 pagine in 8 capitoli: copertina, indice, aperture di capitolo e impaginato completo",
@@ -1160,15 +1169,18 @@
         "en": "Dragone7, streamer · commissioned work"
       },
       "role": {
-        "it": "Identità visiva per il canale e asset per lo streaming",
-        "en": "Visual identity for the channel and streaming assets"
+        "it": "Riprogettazione completa dell’identità visiva e di tutti gli asset per lo streaming",
+        "en": "Complete redesign of the visual identity and of every streaming asset"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Illustrator",
+        "Photoshop",
+        "After Effects",
+        "Blender"
       ],
       "output": {
-        "it": "Asset animati per lo streaming, pagina offline, pannelli, ranks degli iscritti",
-        "en": "Animated streaming assets, offline screen, panels, subscriber ranks"
+        "it": "Schermate starting soon, intermission ed ending, alert, pagina offline, pannelli per Twitch, rank dei sub",
+        "en": "Starting soon, intermission and ending screens, alerts, offline screen, Twitch panels, sub ranks"
       }
     }
   },
@@ -1245,15 +1257,18 @@
     ],
     "brief": {
       "context": {
-        "it": "Progetto personale [DA COMPLETARE: confermare se personale o su commissione]",
-        "en": "Personal project [DA COMPLETARE: confirm personal or commissioned]"
+        "it": "Lavoro su commissione",
+        "en": "Commissioned work"
       },
       "role": {
         "it": "Progettazione del mondo virtuale e delle risorse grafiche collegate",
         "en": "Design of the virtual world and its related graphic assets"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Illustrator",
+        "Photoshop",
+        "Blender",
+        "After Effects"
       ],
       "output": {
         "it": "Mondo virtuale e serie di risorse grafiche",
@@ -1349,19 +1364,19 @@
     ],
     "brief": {
       "context": {
-        "it": "Progetto personale",
-        "en": "Personal project"
+        "it": "Esperimenti personali, non lavori su commissione",
+        "en": "Personal experiments, not client work"
       },
       "role": {
-        "it": "Montaggio, effetti e studi sul movimento",
-        "en": "Editing, effects and motion studies"
+        "it": "Sperimentare e imparare nuove tecniche di montaggio video",
+        "en": "Experimenting with and learning new video editing techniques"
       },
       "tools": [
         "After Effects"
       ],
       "output": {
-        "it": "Serie di video edit pubblicati su YouTube",
-        "en": "A series of video edits published on YouTube"
+        "it": "Serie di video edit sperimentali pubblicati su YouTube",
+        "en": "A series of experimental video edits published on YouTube"
       }
     }
   },
@@ -1480,21 +1495,23 @@
     ],
     "brief": {
       "context": {
-        "it": "Octopus Brand (Youth S.r.l., Milano) · collaborazione freelance e stage",
-        "en": "Octopus Brand (Youth S.r.l., Milan) · freelance collaboration and internship"
+        "it": "Octopus Brand (Youth S.r.l., Milano) · collaborazione dal 2024",
+        "en": "Octopus Brand (Youth S.r.l., Milan) · collaboration since 2024"
       },
       "role": {
-        "it": "Art direction digitale, grafica social, video edit, moda digitale",
-        "en": "Digital art direction, social graphics, video editing, digital fashion"
+        "it": "Artwork e contenuti per i canali social: personaggi che indossano i capi del brand, in linea con la sua identità. Poi video edit e moda digitale",
+        "en": "Artworks and content for the social channels: characters wearing the brand’s garments, in line with its identity. Later video editing and digital fashion"
       },
       "tools": [
-        "Adobe Creative Cloud",
+        "Photoshop",
+        "Illustrator",
         "Blender",
-        "Unity"
+        "Unity",
+        "Substance 3D Painter"
       ],
       "output": {
-        "it": "Artwork per i social 2025, artwork per Diario Be You 2026, due videoclip per i Summer Sales 2025, capi digitali per la realtà virtuale",
-        "en": "Social artworks 2025, artworks for Diario Be You 2026, two video clips for Summer Sales 2025, digital garments for virtual reality"
+        "it": "Artwork per i social, artwork per il Diario Be You 2026 (venduto in tutta Italia), due videoclip per i Summer Sales 2025 usati come ads sui social, capi digitali per la realtà virtuale",
+        "en": "Social artworks, artworks for the Diario Be You 2026 planner (sold across Italy), two clips for Summer Sales 2025 used as social ads, digital garments for virtual reality"
       }
     }
   },
@@ -1893,15 +1910,17 @@
     ],
     "brief": {
       "context": {
-        "it": "Celestia, community italiana di VRChat",
-        "en": "Celestia, an Italian VRChat community"
+        "it": "Celestia, community italiana di VRChat · lavoro su commissione",
+        "en": "Celestia, an Italian VRChat community · commissioned work"
       },
       "role": {
         "it": "Percorso di comunicazione completo: campagna teaser, identità visiva, risorse grafiche per la mappa, poster",
         "en": "The full communication path: teaser campaign, visual identity, graphic assets for the map, posters"
       },
       "tools": [
-        "[DA COMPLETARE: software usati]"
+        "Photoshop",
+        "Illustrator",
+        "Blender"
       ],
       "output": {
         "it": "Teaser video da 15 s, logotype e simbolo, palette e tipografia, versioni 3D chrome, variante di Halloween, poster e volantini",
